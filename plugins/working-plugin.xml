@@ -1,0 +1,8 @@
+<Plugin>
+  <Name>Pullability Working Plugin</Name>
+  <PluginURL>https://raw.githubusercontent.com/elibosley/ca-pullability-test/main/plugins/working.plg</PluginURL>
+  <Support>https://forums.unraid.net/</Support>
+  <Project>https://github.com/elibosley/ca-pullability-test</Project>
+  <Overview>A reachable .plg manifest used to confirm the gate accepts good plugins.</Overview>
+  <Category>Tools:Utilities</Category>
+</Plugin>

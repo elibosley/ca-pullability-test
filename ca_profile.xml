@@ -1,0 +1,7 @@
+<CommunityApplications>
+  <Profile>
+    Test repository for exercising the Community Apps submission pullability gate. It intentionally ships one pullable and one un-pullable Docker app and plugin so the gate's blocking behavior can be verified end to end.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/elibosley/ca-pullability-test/main/icon.svg</Icon>
+  <WebPage>https://github.com/elibosley/ca-pullability-test</WebPage>
+</CommunityApplications>

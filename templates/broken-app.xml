@@ -1,0 +1,12 @@
+<Container version="2">
+  <Name>Pullability Broken App</Name>
+  <Repository>elibosley/this-image-does-not-exist-pullability-test:latest</Repository>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/</Support>
+  <Project>https://github.com/elibosley/ca-pullability-test</Project>
+  <Overview>An image reference that does not exist, used to confirm the gate blocks unpullable Docker apps.</Overview>
+  <Description>This app references a non-existent Docker Hub image, so the docker pullability check should fail (not pullable) and block the submission.</Description>
+  <Category>Tools:Utilities</Category>
+  <TemplateURL>https://raw.githubusercontent.com/elibosley/ca-pullability-test/main/templates/broken-app.xml</TemplateURL>
+</Container>

@@ -1,0 +1,5 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE PLUGIN>
+<PLUGIN name="pullability-working-plugin" author="elibosley" version="2026.06.24" min="6.12.0">
+  <CHANGES>Test plugin manifest used to confirm the gate accepts reachable plugins.</CHANGES>
+</PLUGIN>

@@ -1,0 +1,14 @@
+<Container version="2">
+  <Name>Pullability Working App</Name>
+  <Repository>linuxserver/nginx:latest</Repository>
+  <Registry>https://hub.docker.com/r/linuxserver/nginx</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://forums.unraid.net/</Support>
+  <Project>https://github.com/elibosley/ca-pullability-test</Project>
+  <Overview>A real, pullable image used to confirm the gate accepts good Docker apps.</Overview>
+  <Description>This app references linuxserver/nginx:latest, which resolves successfully, so the docker pullability check should pass for it.</Description>
+  <Category>Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/elibosley/ca-pullability-test/main/templates/working-app.xml</TemplateURL>
+</Container>

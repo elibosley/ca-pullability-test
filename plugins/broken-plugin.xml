@@ -1,0 +1,8 @@
+<Plugin>
+  <Name>Pullability Broken Plugin</Name>
+  <PluginURL>https://raw.githubusercontent.com/elibosley/ca-pullability-test/main/plugins/this-plugin-does-not-exist.plg</PluginURL>
+  <Support>https://forums.unraid.net/</Support>
+  <Project>https://github.com/elibosley/ca-pullability-test</Project>
+  <Overview>A .plg URL that does not exist, used to confirm the gate blocks unreachable plugins.</Overview>
+  <Category>Tools:Utilities</Category>
+</Plugin>
